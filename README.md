@@ -10,8 +10,6 @@
 
 🎥 Watch the step-by-step video: [Download Kaggle API Token](https://www.youtube.com/watch?v=vWMVZNXpB60)
 
-
-
 ## Download Any Data from Kaggle to Colab Directly
 
 Use the provided notebook to pull datasets straight into your Colab environment.
@@ -20,6 +18,9 @@ Use the provided notebook to pull datasets straight into your Colab environment.
 - Run the notebook **step by step** from top to bottom.
 - Make sure your `kaggle.json` is available to the notebook (you’ll be prompted in the notebook to upload/configure it).
 
+## 💡 Follow us for more such content:
+- WhatsApp Channel 👉[Link](https://whatsapp.com/channel/0029VbAYVpaHQbS74BUruk0X)
+- Telegram Channel 👉[Link](https://t.me/+6jdRLJzZRZExMzJl)
 
 ## Explore More AI/ML Support  
 
